@@ -1,0 +1,5 @@
+﻿,step,mode,line_id,from,to,duration_hms,dep_hms,arr_hms,length_km
+0,1,walk,-1,zone:1,stop:1,00:09:00,,,0.6
+1,2,transit,1,stop:1,stop:2,00:12:00,06:10:00,06:22:00,10
+2,3,transit,7,stop:2,stop:4,00:16:00,06:25:00,06:41:00,10
+3,4,walk,-1,stop:4,zone:2,00:09:00,,,0.6

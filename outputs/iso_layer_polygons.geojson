@@ -1,0 +1,42 @@
+{
+  "type": "FeatureCollection",
+  "features": [],
+  "metadata": {
+    "points_total": 2,
+    "thresholds_total": 5,
+    "polygons_total": 0,
+    "method": "concave",
+    "threshold_summaries": [
+      {
+        "threshold_s": 600,
+        "points_selected": 1,
+        "points_used_in_polygons": 0,
+        "polygons_count": 0
+      },
+      {
+        "threshold_s": 1200,
+        "points_selected": 2,
+        "points_used_in_polygons": 0,
+        "polygons_count": 0
+      },
+      {
+        "threshold_s": 1800,
+        "points_selected": 2,
+        "points_used_in_polygons": 0,
+        "polygons_count": 0
+      },
+      {
+        "threshold_s": 2700,
+        "points_selected": 2,
+        "points_used_in_polygons": 0,
+        "polygons_count": 0
+      },
+      {
+        "threshold_s": 3600,
+        "points_selected": 2,
+        "points_used_in_polygons": 0,
+        "polygons_count": 0
+      }
+    ]
+  }
+}

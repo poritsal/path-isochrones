@@ -1,0 +1,78 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.752
+        ]
+      },
+      "properties": {
+        "node": "stop:72",
+        "reachable": true,
+        "generalized_cost": 1012.1999999999999,
+        "travel_time_s": 723,
+        "travel_time_hms": "00:12:03",
+        "wait_time_s": 0,
+        "in_vehicle_time_s": 0,
+        "walk_time_s": 723,
+        "distance_km": 0.80381,
+        "boardings": 0,
+        "transfers": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6176,
+          55.7558
+        ]
+      },
+      "properties": {
+        "node": "zone:3",
+        "reachable": true,
+        "generalized_cost": 0.0,
+        "travel_time_s": 0,
+        "travel_time_hms": "00:00:00",
+        "wait_time_s": 0,
+        "in_vehicle_time_s": 0,
+        "walk_time_s": 0,
+        "distance_km": 0.0,
+        "boardings": 0,
+        "transfers": 0
+      }
+    }
+  ],
+  "metadata": {
+    "rows_total": 543,
+    "features_total": 2,
+    "missing_coordinates_total": 541,
+    "missing_coordinates_examples": [
+      "stop:1",
+      "stop:9",
+      "stop:14",
+      "stop:15",
+      "stop:16",
+      "stop:17",
+      "stop:18",
+      "stop:38",
+      "stop:41",
+      "stop:42",
+      "stop:49",
+      "stop:50",
+      "stop:53",
+      "stop:54",
+      "stop:59",
+      "stop:60",
+      "stop:62",
+      "stop:63",
+      "stop:67",
+      "stop:69"
+    ]
+  }
+}
